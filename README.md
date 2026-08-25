@@ -1,13 +1,13 @@
 # AI Content Detector Docs
 
-[![Runs](https://img.shields.io/badge/runs-927-blue)](https://apify.com/george.the.developer/ai-content-detector)
-[![Users](https://img.shields.io/badge/users-11-green)](https://apify.com/george.the.developer/ai-content-detector)
-[![Apify Store](https://img.shields.io/badge/Apify-Store-orange)](https://apify.com/george.the.developer/ai-content-detector)
+[![Runs](https://img.shields.io/badge/runs-927-blue)](https://apify.com/george.the.developer/ai-content-detector?fpr=bbquoh)
+[![Users](https://img.shields.io/badge/users-11-green)](https://apify.com/george.the.developer/ai-content-detector?fpr=bbquoh)
+[![Apify Store](https://img.shields.io/badge/Apify-Store-orange)](https://apify.com/george.the.developer/ai-content-detector?fpr=bbquoh)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 Consumer documentation and examples for the AI Content Detector actor on Apify. Single-endpoint API. Text in, score out. Pay per call.
 
-The actor lives on Apify Store: https://apify.com/george.the.developer/ai-content-detector
+The actor lives on Apify Store: https://apify.com/george.the.developer/ai-content-detector?fpr=bbquoh
 
 This repo contains documentation, request/response shape, and integration examples in curl, Node, and Python. The actor source itself is not in this repo.
 
